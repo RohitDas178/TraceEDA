@@ -1,4 +1,4 @@
-# DataSphere Analytics 📊✨
+# TraceEDA Analytics 📊✨
 
 > **Enterprise Client-Side Exploratory Data Analysis (EDA), Guided Preprocessing, Multi-Dataset Relational Modeling & AI Executive Intelligence Engine.**
 
